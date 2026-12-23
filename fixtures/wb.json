@@ -1,0 +1,15 @@
+{
+  "sales": [
+    {
+      "srid": "WB-0001",
+      "nmId": 200001,
+      "saleDt": "2026-12-06T09:00:00",
+      "qty": 1,
+      "retailPrice": 1500,
+      "commissionRub": 150,
+      "deliveryRub": 50,
+      "advertRub": 100
+    }
+  ],
+  "returns": []
+}

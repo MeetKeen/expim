@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "sku": "A",
+      "name": "Товар А",
+      "listings": [
+        { "marketplace": "ozon", "externalSku": "OZ-100001" },
+        { "marketplace": "wb", "externalSku": "200001" }
+      ]
+    },
+    {
+      "sku": "B",
+      "name": "Товар Б",
+      "listings": [
+        { "marketplace": "ozon", "externalSku": "OZ-100002" },
+        { "marketplace": "wb", "externalSku": "200002" }
+      ]
+    }
+  ],
+  "purchases": [
+    { "externalId": "po-1", "sku": "A", "date": "2026-12-01", "quantity": 1, "unitCost": 800 },
+    { "externalId": "po-2", "sku": "A", "date": "2026-12-03", "quantity": 3, "unitCost": 1000 },
+    { "externalId": "po-3", "sku": "B", "date": "2026-12-04", "quantity": 5, "unitCost": 600 }
+  ]
+}
